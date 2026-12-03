@@ -15,3 +15,4 @@ A practice project built with React and Vite to learn core React concepts step b
 - [x] **Nested Data & Optional Chaining (`?.`):** Passed nested restaurant objects as props and safely extracted values using destructuring and optional chaining.
 - [x] **Named Exports & Dynamic Images:** Stored mock data and `CDN_URL` in a separate file (`mockData.jsx`), imported them using named imports, and combined `CDN_URL + cloudinaryImageId` to load images.
 - [x] **Rendering Lists with `.map()` & `key`:** Dynamically rendered multiple `RestaurantCard` components from an array using `.map()` and assigned a unique `key` (`restaurant.info.id`) to each card.
+- [x] **State Management (`useState`) & Filtering:** Managed dynamic restaurant data using the `useState` hook and added a "Top Rated Restaurants" button with `onClick` and `.filter()` to update the UI when filtering restaurants with `avgRating > 4`.

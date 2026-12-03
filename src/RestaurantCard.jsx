@@ -18,7 +18,7 @@ function RestaurantCard(props) {
       <div className="res-details">
         <span>⭐ {avgRating}</span>
         <span>• {deliveryTime} minutes</span>
-      </div>
+      </div> 
     </div>
   );
 }
