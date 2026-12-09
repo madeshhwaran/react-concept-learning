@@ -73,16 +73,35 @@
   font-weight: bold;
 }
 
+.filter {
+  margin: 15px 20px;
+}
+
 .filter-btn {
-  margin: 10px;
-  padding: 10px;
-  cursor: pointer;
-  background-color: rgb(12, 168, 229);
-  border: none;
+  padding: 8px 15px;
+  background-color: #f0f0f0;
+  border: 1px solid #ccc;
   border-radius: 5px;
+  cursor: pointer;
 }
 
 .filter-btn:hover {
-  background-color: rgb(63, 204, 226);
+  background-color: #fc8019;
+  color: #ffffff;
+  border-color: #fc8019;
+}
+
+.shimmer-container {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+  padding: 20px;
+}
+
+.shimmer-card {
+  width: 220px;
+  height: 320px;
+  background-color: #f0f0f0;
+  border-radius: 10px;
 }
 

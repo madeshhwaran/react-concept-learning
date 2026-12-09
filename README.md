@@ -22,6 +22,7 @@ A practice project built with React and Vite to learn core React concepts step b
 - [x] **`useEffect` Hook:** Learned how `useEffect` runs side effects after component render and used an empty dependency array (`[]`) to fetch data once on initial load.
 - [x] **Live Swiggy API Integration:** Replaced static mock data with real-time restaurant data using `fetch()` and `async/await`, mapping live API properties like `sla.deliveryTime` and `costForTwo`.
 - [x] **CORS (Cross-Origin Resource Sharing):** Understood browser security restrictions for cross-origin requests and resolved local CORS blocks during development.
+- [x] **Conditional Rendering & Shimmer UI:** Built a `Shimmer` skeleton component and used conditional rendering to display placeholder cards while waiting for live API data.
 
 ## Running Locally (CORS Note)
 This project fetches live data from Swiggy's API. To prevent browser CORS blocks on `localhost`, enable the **Allow CORS** browser extension (or configure a Vite proxy in `vite.config.js`) while running `npm run dev`.

@@ -2,6 +2,7 @@ import React from 'react'
 import RestaurantCard from './RestaurantCard.jsx'
 import { useState, useEffect } from 'react'
 // import { restaurantList } from './mockData.jsx'
+import Shimmer from './Shimmer.jsx';
 
 function Body() {
 
@@ -22,7 +23,13 @@ function Body() {
         setListOfRestuarant(restaurants || []);
     }
 
-    return (
+    if (listOfRestuarant.length === 0) {
+        return <Shimmer />
+    }
+
+    return listOfRestuarant.length === 0 ? (
+        <Shimmer />
+    ) : (
         <div className='body'>
             <div className='filter'>
                 <button className='filter-btn'
