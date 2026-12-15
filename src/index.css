@@ -77,7 +77,8 @@
   margin: 15px 20px;
 }
 
-.filter-btn, .login-btn {
+.filter-btn,
+.login-btn {
   padding: 8px 15px;
   background-color: #f0f0f0;
   border: 1px solid #ccc;
@@ -85,7 +86,8 @@
   cursor: pointer;
 }
 
-.filter-btn:hover, .login-btn:hover {
+.filter-btn:hover,
+.login-btn:hover {
   background-color: #fc8019;
   color: #ffffff;
   border-color: #fc8019;
@@ -103,4 +105,31 @@
   height: 320px;
   background-color: #f0f0f0;
   border-radius: 10px;
+}
+
+.filter,
+.search {
+  display: flex;
+  gap: 5px;
+  justify-content: center;
+}
+
+.search-box {
+  padding: 8px 200px;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+}
+
+.search button {
+  padding: 8px 15px;
+  background-color: #f0f0f0;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.search button:hover {
+  background-color: #fc8019;
+  color: #ffffff;
+  border-color: #fc8019;
 }
